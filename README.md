@@ -7,8 +7,6 @@ This repository contains the source code for the official website.
 ## Links
 
 **Website:** https://alchemistcat.github.io/  
-**Source code:** https://github.com/AlchemistCat/AlchemistCat.github.io (this repo)  
-**GitHub:** https://github.com/AlchemistCat  
 **Official game Bluesky:** https://bsky.app/profile/thealchemistcat.bsky.social  
 **My personal Bluesky (Mahyar):** https://bsky.app/profile/mahyar67.bsky.social  
 **Email:** alchemist.cat.game@gmail.com
@@ -23,7 +21,7 @@ HTML, CSS, [Milligram](https://milligram.io/) and GitHub Pages.
 **`milligram.css`:** MIT License, by the [Milligram project](https://github.com/milligram/milligram). Not my work.  
 **`palette.css`:** CC0 1.0, by Varen (Mahyar).  
 **Favicon:** CC0 1.0, by Varen (Mahyar).  
-**Elara's foot artwork:** CC BY 4.0, by Varen (Mahyar).
+**Elara's feety artwork:** CC BY 4.0, by Varen (Mahyar).
 
 [MIT](https://opensource.org/license/MIT) · [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
 
