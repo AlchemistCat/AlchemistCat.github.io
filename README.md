@@ -4,9 +4,9 @@ A simple open source website for a small indie open source game project about a 
 
 ## Links
 
-**Website:** https://alchemistcat.github.io/
-**My personal Bluesky (Mahyar):** https://bsky.app/profile/mahyar67.bsky.social
-**Official game Bluesky:** https://bsky.app/profile/thealchemistcat.bsky.social
+**Website:** https://alchemistcat.github.io/   
+**My personal Bluesky (Mahyar):** https://bsky.app/profile/mahyar67.bsky.social   
+**Official game Bluesky:** https://bsky.app/profile/thealchemistcat.bsky.social   
 
 ## Technology
 
